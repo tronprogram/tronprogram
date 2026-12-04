@@ -1,6 +1,5 @@
-![Header](./test.png)
+### tronprogram
 
-I'm tronprogram. You may also find me on the net as Tron, Tron03 or ZeroThree. I'm a 🇨🇴 Colombian Junior dev.
-I really like searching and looking around stuff that I enjoy.
+Full-stack software developer from Colombia building web platforms, desktop tools, and backend APIs.
 
-Currently learning Python!
+**Stack:** Python (FastAPI), TypeScript (React, Angular), PHP 8, PostgreSQL (PL/pgSQL), Linux, Docker, GitHub Actions.
